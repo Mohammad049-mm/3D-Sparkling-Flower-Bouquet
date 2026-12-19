@@ -26,6 +26,5 @@ Run the script from your terminal:
 python3 miraa.py
 ```
 
-*Note: Keep the window open for at least **15 seconds** so the `bouquet_3d.mp4` export finishes cleanly.*
 
 
