@@ -28,12 +28,4 @@ python3 miraa.py
 
 *Note: Keep the window open for at least **15 seconds** so the `bouquet_3d.mp4` export finishes cleanly.*
 
-## ⚙️ Configuration
-Adjust frame rate, recording length, reveal timing, or output filename at the top of `miraa.py`:
 
-```python
-FPS = 30
-RECORD_DURATION_SEC = 15.0
-REVEAL_DURATION_SEC = 9.5
-OUTPUT_FILENAME = "bouquet_3d.mp4"
-```
